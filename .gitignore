@@ -1,0 +1,27 @@
+# Rust build artifacts
+target/
+/vault-dashboards
+/collector/vault-dashboards
+
+# Local config (config.example.toml is the tracked template)
+config.toml
+collector/config.toml
+
+# Data snapshots produced by the collector
+data.json
+fast.json
+fast-local.json
+slow-*.json
+data/
+snapshots/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+# Copy to ~/.config/vault-dashboards/config.toml
+# (or set VAULT_DASHBOARDS_CONFIG to the path of another file).
+
+# Folder that receives the JSON files. Absolute path, or starting with "~/".
+data_dir = "/path/to/vault/dashboards/data"
+
+# SSH host (or alias) of a Proxmox node. Empty: the Proxmox section is turned off.
+pve_ssh_host = ""
+
+# GitHub logins to show. Each one must be logged in to gh. Empty: every account logged in to gh.
+github_accounts = []
+
+# Other AI tools that log their usage, one block per tool (repeat the block to add more).
+# `dir` holds YYYY-MM.jsonl files with one line per reply:
+# {"ts": 1797359794, "model": "my-model", "prompt": 120, "completion": 45}
+# ts: Unix time in seconds. prompt and completion: token counts.
+# Keep these blocks at the end of the file.
+#[[extra_jsonl_sources]]
+#name = "Local TUI"
+#dir = "/path/to/usage"

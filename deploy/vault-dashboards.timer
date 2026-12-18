@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Vault Dashboards collector every 2 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=2min
+AccuracySec=10s
+Unit=vault-dashboards.service
+
+[Install]
+WantedBy=timers.target

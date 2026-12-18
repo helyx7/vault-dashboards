@@ -1,0 +1,9 @@
+{
+  "id": "vault-dashboards",
+  "name": "Vault Dashboards",
+  "version": "0.3.1",
+  "minAppVersion": "1.7.2",
+  "description": "Hub : usage IA, GitHub, périphériques et serveur, depuis les fichiers JSON d'un collecteur local.",
+  "author": "vault-dashboards",
+  "isDesktopOnly": false
+}

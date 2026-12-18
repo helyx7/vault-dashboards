@@ -1,0 +1,11 @@
+[Unit]
+Description=Vault Dashboards collector
+Documentation=https://github.com/helyx7/vault-dashboards
+
+[Service]
+Type=oneshot
+Environment="PATH=%h/.local/bin:/usr/local/bin:/usr/bin"
+ExecStart=%h/.local/bin/vault-dashboards
+TimeoutStartSec=5min
+Nice=10
+IOSchedulingClass=idle
